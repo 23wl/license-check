@@ -1,0 +1,13 @@
+{
+  "name": "license-check",
+  "version": "1.0.0",
+  "description": "Report the licenses of installed dependencies.",
+  "type": "module",
+  "bin": { "license-check": "./bin/license-check.js" },
+  "main": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["license","dependencies","cli"],
+  "author": "23wl",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
